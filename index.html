@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labident - Clínica Dental de Vanguardia</title>
+    <meta name="description" content="Clínica dental moderna con servicios de excelencia en Providencia, Santiago. Especialistas en tratamientos dentales avanzados.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="logolabident.jpeg" alt="LABIDENT Logo" style="height: 50px; width: auto;">
+                </div>
+                
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html#inicio" class="nav-link">Inicio</a>
+                    <a href="index.html#nosotros" class="nav-link">Sobre Nosotros</a>
+                    <a href="servicios.html" class="nav-link">Servicios</a>
+                    <a href="index.html#casos" class="nav-link">Casos de Éxito</a>
+                    <a href="index.html#testimonios" class="nav-link">Testimonios</a>
+                    <a href="blog.html" class="nav-link">Blog</a>
+                    <a href="index.html#faq" class="nav-link">FAQ</a>
+                    <a href="index.html#contacto" class="nav-link">Contacto</a>
+                    <div class="language-toggle">
+                        <button class="lang-btn active" data-lang="es">ES</button>
+                        <button class="lang-btn" data-lang="en">EN</button>
+                    </div>
+                </div>
+                
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title" data-translate="hero.title">Sonrisas que Transforman Vidas</h1>
+            <p class="hero-subtitle" data-translate="hero.subtitle">
+                Innovación dental de vanguardia en Providencia. Experiencia, tecnología y excelencia en cada tratamiento.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn btn-primary" data-translate="hero.cta">Agendar Consulta</a>
+                <a href="#servicios" class="btn btn-secondary" data-translate="hero.learn">Conocer Servicios</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder">
+                <svg width="600" height="400" viewBox="0 0 600 400" fill="none">
+                    <rect width="600" height="400" fill="url(#gradient)"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="600" y2="400">
+                            <stop offset="0%" stop-color="#512DA8"/>
+                            <stop offset="100%" stop-color="#673AB7"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="300" cy="150" r="60" fill="white" opacity="0.3"/>
+                    <path d="M250 200 L280 230 L300 200 L320 230 L350 200" stroke="white" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-user-doctor"></i></div>
+                    <h3 data-translate="features.expertise.title">Expertos Certificados</h3>
+                    <p data-translate="features.expertise.desc">Profesionales altamente capacitados con experiencia internacional</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-microscope"></i></div>
+                    <h3 data-translate="features.technology.title">Tecnología de Vanguardia</h3>
+                    <p data-translate="features.technology.desc">Equipos de última generación para diagnósticos precisos</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3 data-translate="features.quality.title">Calidad Garantizada</h3>
+                    <p data-translate="features.quality.desc">Comprometidos con la excelencia en cada procedimiento</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 data-translate="features.care.title">Atención Personalizada</h3>
+                    <p data-translate="features.care.desc">Trato humano y dedicado a cada paciente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="about.title">Sobre Nosotros</h2>
+                <p class="section-subtitle" data-translate="about.subtitle">
+                    Más de una década transformando sonrisas en Providencia
+                </p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 data-translate="about.vision.title">Nuestra Visión</h3>
+                    <p data-translate="about.vision.desc">
+                        En Labident, creemos que una sonrisa saludable es fundamental para el bienestar integral de cada persona. 
+                        Nos dedicamos a proporcionar servicios dentales excepcionales utilizando las últimas tecnologías y técnicas 
+                        actualizadas en un ambiente acogedor y profesional.
+                    </p>
+                    <h3 data-translate="about.mission.title">Nuestra Misión</h3>
+                    <p data-translate="about.mission.desc">
+                        Ofrecer tratamientos dentales de la más alta calidad, combinando experiencia clínica, innovación tecnológica 
+                        y un enfoque humano personalizado. Nos comprometemos a educar a nuestros pacientes sobre salud bucal 
+                        y proporcionar soluciones integrales que mejoren su calidad de vida.
+                    </p>
+                    <h3 data-translate="about.values.title">Nuestros Valores</h3>
+                    <ul>
+                        <li data-translate="about.values.item1">Excelencia en cada procedimiento</li>
+                        <li data-translate="about.values.item2">Ética profesional inquebrantable</li>
+                        <li data-translate="about.values.item3">Innovación continua</li>
+                        <li data-translate="about.values.item4">Compromiso con la satisfacción del paciente</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number">+5000</div>
+                        <div class="stat-label" data-translate="about.stats.patients">Pacientes Atendidos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">+10</div>
+                        <div class="stat-label" data-translate="about.stats.years">Años de Experiencia</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label" data-translate="about.stats.satisfaction">Satisfacción del Paciente</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="services.title">Nuestros Servicios</h2>
+                <p class="section-subtitle" data-translate="services.subtitle">
+                    Soluciones integrales para tu salud dental
+                </p>
+                <a href="servicios.html" class="btn btn-secondary" style="margin-top: 1rem;">Ver Todos los Servicios →</a>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-tooth"></i></div>
+                    <h3 data-translate="services.cleaning.title">Limpieza Dental Profesional</h3>
+                    <p data-translate="services.cleaning.desc">Higiene completa para prevenir enfermedades y mantener tu sonrisa brillante</p>
+                    <a href="#contacto" class="service-link" data-translate="services.cta">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-sparkles"></i></div>
+                    <h3 data-translate="services.whitening.title">Blanqueamiento Dental</h3>
+                    <p data-translate="services.whitening.desc">Técnicas avanzadas para aclarar tu sonrisa de forma segura y efectiva</p>
+                    <a href="#contacto" class="service-link" data-translate="services.cta">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-teeth"></i></div>
+                    <h3 data-translate="services.implants.title">Implantes Dentales</h3>
+                    <p data-translate="services.implants.desc">Reemplazo dental permanente con la última tecnología en implantes</p>
+                    <a href="#contacto" class="service-link" data-translate="services.cta">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-teeth-open"></i></div>
+                    <h3 data-translate="services.orthodontics.title">Ortodoncia</h3>
+                    <p data-translate="services.orthodontics.desc">Ortodoncia tradicional y invisible para alinear perfectamente tus dientes</p>
+                    <a href="#contacto" class="service-link" data-translate="services.cta">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-syringe"></i></div>
+                    <h3 data-translate="services.root.title">Tratamiento de Conducto</h3>
+                    <p data-translate="services.root.desc">Salvamos tu diente con procedimientos indoloros y modernos</p>
+                    <a href="#contacto" class="service-link" data-translate="services.cta">Más información →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h3 data-translate="services.cosmetic.title">Odontología Estética</h3>
+                    <p data-translate="services.cosmetic.desc">Transformación de tu sonrisa con carillas, coronas y diseños personalizados</p>
+                    <a href="#contacto" class="service-link" data-translate="services.cta">Más información →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Éxito -->
+    <section id="casos" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="portfolio.title">Casos de Éxito</h2>
+                <p class="section-subtitle" data-translate="portfolio.subtitle">
+                    Transformaciones reales que nos enorgullecen
+                </p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-placeholder">
+                        <svg width="100%" height="250" viewBox="0 0 400 250" fill="none">
+                            <rect width="400" height="250" fill="#512DA8" opacity="0.1"/>
+                            <circle cx="200" cy="100" r="40" fill="#FDD835" opacity="0.3"/>
+                            <path d="M150 140 L170 170 L200 140 L230 170 L250 140" stroke="#512DA8" stroke-width="10" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="portfolio.case1.title">Blanqueamiento Profesional</h3>
+                    <p data-translate="portfolio.case1.desc">Transformación completa en 3 sesiones</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-placeholder">
+                        <svg width="100%" height="250" viewBox="0 0 400 250" fill="none">
+                            <rect width="400" height="250" fill="#512DA8" opacity="0.1"/>
+                            <circle cx="200" cy="100" r="40" fill="#FDD835" opacity="0.3"/>
+                            <path d="M150 140 L170 170 L200 140 L230 170 L250 140" stroke="#512DA8" stroke-width="10" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="portfolio.case2.title">Ortodoncia Invisible</h3>
+                    <p data-translate="portfolio.case2.desc">Alineación perfecta en 18 meses</p>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-placeholder">
+                        <svg width="100%" height="250" viewBox="0 0 400 250" fill="none">
+                            <rect width="400" height="250" fill="#512DA8" opacity="0.1"/>
+                            <circle cx="200" cy="100" r="40" fill="#FDD835" opacity="0.3"/>
+                            <path d="M150 140 L170 170 L200 140 L230 170 L250 140" stroke="#512DA8" stroke-width="10" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-translate="portfolio.case3.title">Reconstrucción Completa</h3>
+                    <p data-translate="portfolio.case3.desc">Implantes y estética dental integral</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="testimonials.title">Lo que Dicen Nuestros Pacientes</h2>
+                <p class="section-subtitle" data-translate="testimonials.subtitle">
+                    Testimonios reales de personas que confiaron en nosotros
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text" data-translate="testimonials.test1.text">
+                        "Excelente atención profesional. El equipo es muy amable y los tratamientos son de primera calidad. 
+                        Mi sonrisa ha mejorado increíblemente."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong data-translate="testimonials.test1.name">María González</strong>
+                        <span data-translate="testimonials.test1.treatment">Blanqueamiento</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text" data-translate="testimonials.test2.text">
+                        "El mejor dentista al que he ido. Profesionales, modernos y muy cuidadosos. El proceso de implantes 
+                        fue mucho más cómodo de lo que esperaba."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong data-translate="testimonials.test2.name">Carlos Mendoza</strong>
+                        <span data-translate="testimonials.test2.treatment">Implantes</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text" data-translate="testimonials.test3.text">
+                        "Recuerdo y atención al detalle impresionantes. Me explicaron todo paso a paso y ahora tengo 
+                        una sonrisa perfecta gracias al tratamiento de ortodoncia."
+                    </p>
+                    <div class="testimonial-author">
+                        <strong data-translate="testimonials.test3.name">Ana Martínez</strong>
+                        <span data-translate="testimonials.test3.treatment">Ortodoncia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Preview -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="blog.title">Artículos de Interés</h2>
+                <p class="section-subtitle" data-translate="blog.subtitle">
+                    Consejos y actualizaciones sobre salud dental
+                </p>
+                <a href="blog.html" class="btn btn-secondary" style="margin-top: 1rem;">Ver Blog Completo →</a>
+            </div>
+            <div class="blog-grid">
+                <a href="blog.html" class="blog-card">
+                    <div class="blog-placeholder">
+                        <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                            <rect width="400" height="200" fill="url(#blogGradient)"/>
+                            <defs>
+                                <linearGradient id="blogGradient" x1="0" y1="0" x2="400" y2="200">
+                                    <stop offset="0%" stop-color="#512DA8"/>
+                                    <stop offset="100%" stop-color="#673AB7"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-translate="blog.article1.title">¿Cómo Cuidar tus Dientes en Casa?</h3>
+                    <p data-translate="blog.article1.desc">Consejos profesionales para mantener una higiene oral óptima...</p>
+                </a>
+                <a href="blog.html" class="blog-card">
+                    <div class="blog-placeholder">
+                        <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                            <rect width="400" height="200" fill="url(#blogGradient2)"/>
+                            <defs>
+                                <linearGradient id="blogGradient2" x1="0" y1="0" x2="400" y2="200">
+                                    <stop offset="0%" stop-color="#512DA8"/>
+                                    <stop offset="100%" stop-color="#673AB7"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-translate="blog.article2.title">Ventajas de la Ortodoncia Invisible</h3>
+                    <p data-translate="blog.article2.desc">Descubre por qué cada vez más personas eligen esta opción...</p>
+                </a>
+                <a href="blog.html" class="blog-card">
+                    <div class="blog-placeholder">
+                        <svg width="100%" height="200" viewBox="0 0 400 200" fill="none">
+                            <rect width="400" height="200" fill="url(#blogGradient3)"/>
+                            <defs>
+                                <linearGradient id="blogGradient3" x1="0" y1="0" x2="400" y2="200">
+                                    <stop offset="0%" stop-color="#FDD835"/>
+                                    <stop offset="100%" stop-color="#FFB300"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-translate="blog.article3.title">Implantes Dentales: Todo lo que Necesitas Saber</h3>
+                    <p data-translate="blog.article3.desc">Información completa sobre este tratamiento revolucionario...</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="faq.title">Preguntas Frecuentes</h2>
+                <p class="section-subtitle" data-translate="faq.subtitle">
+                    Respuestas a las consultas más comunes
+                </p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-translate="faq.q1.question">¿Con qué frecuencia debo visitar al dentista?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer" data-translate="faq.q1.answer">
+                        Recomendamos una visita cada 6 meses para limpiezas profesionales y revisiones. Sin embargo, 
+                        dependiendo de tu salud dental, tu dentista puede sugerir visitas más frecuentes.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-translate="faq.q2.question">¿Cuánto dura un tratamiento de blanqueamiento?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer" data-translate="faq.q2.answer">
+                        Los resultados pueden durar entre 1 a 3 años dependiendo de tus hábitos (alimentación, higiene, tabaco). 
+                        Con cuidados apropiados y seguimiento, puedes mantener tu sonrisa brillante por mucho tiempo.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-translate="faq.q3.question">¿Los implantes dentales son dolorosos?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer" data-translate="faq.q3.answer">
+                        No. El procedimiento se realiza con anestesia local, por lo que no sentirás dolor durante la cirugía. 
+                        Después, la mayoría de los pacientes experimentan solo molestias leves que se manejan con medicamentos suaves.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span data-translate="faq.q4.question">¿Aceptan seguros médicos?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer" data-translate="faq.q4.answer">
+                        Sí, trabajamos con múltiples compañías de seguros. Contacta con nosotros para verificar si tu seguro 
+                        tiene cobertura en nuestra clínica y qué procedimientos están incluidos.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="contact.title">Contáctanos</h2>
+                <p class="section-subtitle" data-translate="contact.subtitle">
+                    Estamos aquí para ayudarte. Agenda tu consulta hoy
+                </p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h3 data-translate="contact.address.title">Dirección</h3>
+                            <p>Padre Mariano 391<br>Providencia, Región Metropolitana<br>Código Postal: 7500015</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h3 data-translate="contact.phone.title">Teléfono</h3>
+                            <p><a href="tel:+56941094659">+56 9 4109 4659</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h3 data-translate="contact.email.title">Email</h3>
+                            <p><a href="mailto:clinicadental@gmail.com">clinicadental@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-globe"></i></div>
+                        <div>
+                            <h3 data-translate="contact.social.title">Redes Sociales</h3>
+                            <p>@clínica_labident</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required data-placeholder-es="Nombre Completo" data-placeholder-en="Full Name">
+                            <label for="name" data-translate="form.name.label">Nombre Completo</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required data-placeholder-es="Email" data-placeholder-en="Email">
+                            <label for="email" data-translate="form.email.label">Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required data-placeholder-es="Teléfono" data-placeholder-en="Phone">
+                            <label for="phone" data-translate="form.phone.label">Teléfono</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="" data-translate="form.service.placeholder">Selecciona un servicio</option>
+                                <option value="limpieza" data-translate="form.service.cleaning">Limpieza Dental</option>
+                                <option value="blanqueamiento" data-translate="form.service.whitening">Blanqueamiento</option>
+                                <option value="implantes" data-translate="form.service.implants">Implantes</option>
+                                <option value="ortodoncia" data-translate="form.service.orthodontics">Ortodoncia</option>
+                                <option value="conductor" data-translate="form.service.root">Tratamiento de Conducto</option>
+                                <option value="estetica" data-translate="form.service.cosmetic">Odontología Estética</option>
+                                <option value="consulta" data-translate="form.service.consultation">Consulta General</option>
+                            </select>
+                            <label for="service" data-translate="form.service.label">Servicio de Interés</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="4" required data-placeholder-es="Mensaje" data-placeholder-en="Message"></textarea>
+                            <label for="message" data-translate="form.message.label">Mensaje</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit" data-translate="form.submit">Enviar Consulta</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logolabident.jpeg" alt="LABIDENT Logo" style="height: 50px; width: auto;">
+                    </div>
+                    <p data-translate="footer.desc">
+                        Clínica dental moderna comprometida con tu salud y bienestar
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer.quick.title">Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html#inicio">Inicio</a></li>
+                        <li><a href="index.html#nosotros">Sobre Nosotros</a></li>
+                        <li><a href="servicios.html">Servicios</a></li>
+                        <li><a href="index.html#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer.services.title">Servicios</h3>
+                    <ul>
+                        <li>Limpieza Dental</li>
+                        <li>Blanqueamiento</li>
+                        <li>Implantes</li>
+                        <li>Ortodoncia</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 data-translate="footer.follow.title">Síguenos</h3>
+                    <p>@clínica_labident</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook" target="_blank">
+                            <i class="fa-brands fa-facebook"></i>
+                        </a>
+                        <a href="#" aria-label="WhatsApp" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#" aria-label="YouTube" target="_blank">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Labident. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
